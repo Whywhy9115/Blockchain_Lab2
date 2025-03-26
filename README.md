@@ -1,21 +1,28 @@
-##  Fall 2024 Blockchain and SQL Fundamentals 46912, 95827 Lab 2
-### Carnegie Mellon University MSCF
-### Due to Canvas on Thursday, November 21, 2024 11:59 PM
-### Assigned Thursday, November 7, 2024
+
+
+##  Spring 2025 Developing Blockchain Use Cases
+### Carnegie Mellon University
+### Due to Canvas: Wednesday, April 9, 2025
+### Assigned: Wednesday, March 26, 2025
 ### 10 Points
 ### Deliverable: A single .pdf file named Lab2.pdf with clearly labelled answers.
 
+
 **Learning Objectives:**
 
-In Part A, we will work **without a smart contract**. We will start the Hardhat
-network in its own shell and interact with the shell via a Javascript program.
-Part A illustrates client server computing and a simple decentralized payment system.
+We have two main objectives in this lab. The first is to introduce you to how an Ethereum payment system works, and the second is to show you how tokens can be created using smart contracts.
 
-In Part B, we will work with an **ERC20 token contract**. ERC20 tokens are at the heart of many DeFi applications.
+Part A: We will work without a smart contract. We'll start the Hardhat network in its own shell and interact with it via a JavaScript program. This part illustrates client-server computing and a simple decentralized payment system.
+
+Part B: We will work with an ERC20 token contract. ERC20 tokens are central to many decentralized finance (DeFi) applications. For example, since Ethereum (ETH) is more volatile than the US dollar, we might want to create a token that maps one-to-one with the US dollar. We would likely build that token according to the ERC-20 standard, which we will explore in this lab.
 
 **Deliverable:**
 
 Please compile your answers to questions E0 through E31 into a single PDF file named ‘Lab2.pdf’. Ensure that the file is well-organized and properly labeled. Submit this single PDF file to Canvas.
+
+**Policy on Using Copilot:**
+
+[Copilot](https://www.cmu.edu/computing/services/ai/copilot/index.html) may be used during this lab work if you believe it will help you understand the material better. However, please do not rely solely on Copilot (or any other LLM) to generate all the answers, as this would defeat the purpose of the lab work.
 
 ## Part A. Writing a client side program to interact with a Hardhat network running locally in its own shell.
 

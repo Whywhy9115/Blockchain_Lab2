@@ -1,11 +1,14 @@
 
 
-##  Spring 2025 Developing Blockchain Use Cases
+
+##  Fall 2025 Blockchain and SQL
 ### Carnegie Mellon University
-### Due to Canvas: Wednesday, April 9, 2025
-### Assigned: Wednesday, March 26, 2025
+### Due to Canvas: Thursday, September 25, 2025
+### Lab 2
+### Assigned: Thursday, August 28, 2025
 ### 10 Points
-### Deliverable: A single .pdf file named Lab2.pdf with clearly labelled answers.
+### Deliverable: A single .pdf file named Lab1.pdf with clearly labelled answers.
+
 
 
 **Learning Objectives:**
@@ -28,19 +31,23 @@ Please compile your answers to questions E0 through E31 into a single PDF file n
 
 1. In an empty directory named Lab2_PartA, begin by setting up an npm package. When prompted, hit return and select the defaults.
 ```
-npm init     
+npm init
+
 ```
 2. We will use Hardhat for development.
 
 ```
-npm install --save-dev hardhat
+npm install --save-dev hardhat@^2.14.0
 ```
+Warning may be ignored.
+
 3. Create an empty Hardhat configuration.
 ```
-npx hardhat init     
+npx hardhat     
 ```
 4. We will develop using the Hardhat plugins from the nomic foundation.
 ```
+
 npm install --save-dev @nomicfoundation/hardhat-toolbox
 ```
 5. We need to refer to these tools in the config.js file. At top of hardhat.config.js, put the following line:

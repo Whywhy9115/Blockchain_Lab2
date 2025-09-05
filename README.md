@@ -156,7 +156,7 @@ contract named MyAdvancedToken.sol](../../blob/master/Lab2PartB/MyAdvancedToken.
 
 10. It is very important that you take some time to study the contract before continuing. It
 has documentation designed to get you up and running and shows you how to interact with
-the contract using the hardhat console.
+the contract using the hardhat console. For what follows to make sense, you need to take some time and read over the contract documentation.
 
 11. Using Node Package Execute (npx), compile the code with the following command. We do
 this in the directory just above the contracts directory.
@@ -182,7 +182,10 @@ ERC20 Token Problems
 
 In the problems below, Alice, Bob, Charlie, Donna and Emily are associated
 with the first five accounts provided in Hardhat. Each begins with 10,000 ether in his or her account.
-Use ethers.getSigners(); to establish these names to accounts.
+Use ethers.getSigners(); to establish these names to accounts. The
+proper use of ethers.getSigners(); is described within the contract, MyAdvancedToken.sol.
+
+You will be working through questions E7 through E31.
 
 In some questions, you are asked to show the receipt from a transaction. Here is a common pattern
 to get a receipt (and events in the logs).

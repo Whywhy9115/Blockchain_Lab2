@@ -1,11 +1,9 @@
 
 
-
-##  Fall 2025 Blockchain and SQL
 ### Carnegie Mellon University
+##  Fall 2025 Blockchain and SQL
+### Blockchain Lab 2 Assigned: September 11, 2025
 ### Due to Canvas: Wednesday, September 24, 2025
-### Lab 2
-### Assigned: September 11, 2025
 ### 10 Points
 ### Deliverable: A single .pdf file named Lab1.pdf with clearly labelled answers.
 

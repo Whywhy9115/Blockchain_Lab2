@@ -121,24 +121,18 @@ npm init
 4. Now, within the Lab2_PartB directory, install hardhat:
 
 ```
-npm install --save-dev hardhat
+npm install --save-dev hardhat@^2.14.0
 
 ```
 5. Next, within the Lab2_PartB directory, initialize Hardhat with the Node Package Execute (npx) command:
 
 ```
-npx hardhat init
+npx hardhat
 ```
 
 You will need to select "Create an empty hardhat.config.js".
 
-6. The npx command creates a hardhat.config.js. In addition, if you are asked to do so,
-run the following npm command.
-
-```
-npm install --save-dev "hardhat@^2.18.2"
-
-```
+6. The npx command creates a hardhat.config.js.
 
 7. Within the project directory, install the Hardhat toolbox:
 

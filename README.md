@@ -132,7 +132,7 @@ npx hardhat
 
 You will need to select "Create an empty hardhat.config.js".
 
-6. The npx command creates a hardhat.config.js.
+6. The next command installs code from the Nomic Foundation, which is a curated set of plugins and tools that enhance the Hardhat development experience.
 
 7. Within the project directory, install the Hardhat toolbox:
 
